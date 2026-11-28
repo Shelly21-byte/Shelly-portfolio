@@ -1,0 +1,337 @@
+{
+ "personal_info": {
+  "name": "Shelly Sharma",
+  "tagline": "Aspiring Data Analyst | B.Tech CSE Undergraduate",
+  "roles": [
+   "Aspiring Data Analyst",
+   "B.Tech CSE Undergraduate"
+  ],
+  "about_texts": [
+   "I'm Shelly Sharma, a Computer Science undergraduate at VIT Bhopal University with a growing interest in Data Analytics and Business Intelligence.",
+   "My journey into data analytics started with a fascination for data visualization and dashboards. What began as curiosity about transforming messy datasets into meaningful insights gradually became something I genuinely enjoy. Exploring tools like SQL, Python, Excel and Power BI helped me discover a field where technology, creativity and analytical thinking come together.",
+   "Beyond technology, I enjoy taking initiative, leading teams and organizing events. My experiences in student leadership have helped me develop communication, coordination and problem-solving skills.",
+   "I'm a curious, observant and creative person who believes in consistency and continuous learning. Outside academics, I enjoy travelling, reading and gardening.",
+   "Currently, I'm focused on building a strong career in Data Analytics while keeping my doors open to advanced academic pursuits and research in the future."
+  ],
+  "stats": [],
+  "resume_url": "",
+  "photos": [
+   "/shelly.jpeg"
+  ]
+ },
+ "education": [
+  {
+   "degree": "B.Tech in Computer Science and Engineering",
+   "institution": "VIT Bhopal University",
+   "location": "Bhopal, India",
+   "period": "2023 - 2027",
+   "description": "Core CSE program with a focus on data analytics, databases and business intelligence."
+  },
+  {
+   "degree": "Class XII",
+   "institution": "DAV Public School",
+   "location": "Kota, Rajasthan",
+   "period": "2022",
+   "description": "Completed senior secondary education."
+  }
+ ],
+ "projects": [
+  {
+   "title": "SME Working Capital & Payment Risk Analytics",
+   "description": "An end-to-end analytics system that helps a small business see who pays late, how much cash is at risk, and what collections should be chased first. It combines a Python and MySQL data pipeline with a 5-page Power BI dashboard covering receivables aging, payment behavior, risk segments and 7/30/60-day cashflow outlooks.",
+   "image": "/project-1.png",
+   "category": "Finance Analytics",
+   "technologies": [
+    "Python",
+    "MySQL",
+    "Power BI",
+    "DAX"
+   ],
+   "link": "https://github.com/Shelly21-byte/SME-Working-Capital-Analytics",
+   "problem": "SMEs struggle to see which customers are slow to pay and how much cash is at risk.",
+   "solution": "Built a Python + MySQL pipeline to clean and model ~429K records across 5 datasets, with SQL views for receivables aging, payment behavior and risk segmentation, plus a 5-page Power BI dashboard with 7/30/60-day cashflow outlooks.",
+   "result": "Flagged 254 high-risk customers holding 136.34M in outstanding exposure to prioritize collections."
+  },
+  {
+   "title": "Kota TPS - Generation, PLF & Outage Analytics",
+   "description": "A Power BI analytics report for a 1,240 MW, 7-unit thermal power plant. It reconciles messy daily operational records and tracks generation, Plant Load Factor (PLF), outages and coal stock across 4 pages, making unit performance and outage impact easy to compare.",
+   "image": "/project-2.png",
+   "category": "Operations Analytics",
+   "technologies": [
+    "Excel",
+    "SQL",
+    "Python",
+    "Power BI"
+   ],
+   "link": "https://github.com/Shelly21-byte/Kota-TPS-Generation-Outage-Analytics",
+   "problem": "Irregular unit-level operational records made it hard to compare unit performance and outage impact.",
+   "solution": "Reconciled 360 records across 45 days, validated PLF and generation-variance metrics programmatically, and built a 4-page Power BI dashboard.",
+   "result": "Identified Unit 6 as the PLF leader (82.35%) and showed turbine outages caused 1.80x the generation loss of generator outages."
+  },
+  {
+   "title": "Digital Customer Journey & Conversion Intelligence",
+   "description": "A funnel and conversion study of 200K e-commerce sessions. It follows customers from first visit to checkout, shows where they drop off, compares acquisition channels and cohorts, and presents the story in a 5-page Power BI dashboard with retention measures built in DAX.",
+   "image": "/project-3.png",
+   "category": "Product & Marketing Analytics",
+   "technologies": [
+    "Python",
+    "MySQL",
+    "Power BI",
+    "DAX"
+   ],
+   "link": "https://github.com/Shelly21-byte/Digital-Customer-Journey-Conversion-Intelligence",
+   "problem": "Teams need to know where customers drop off and which channels convert best.",
+   "solution": "Modeled 200K sessions in Python and MySQL for multi-stage funnel analysis, and built a dashboard with Power Query and retention DAX.",
+   "result": "Tracked INR 397M in simulated revenue at 7.93% session conversion and pinpointed a 65.2% checkout-abandonment bottleneck."
+  },
+  {
+   "title": "AI-Powered Supply Chain & Inventory Intelligence (Upcoming)",
+   "description": "An upcoming project that will use Python, SQL and Power BI to build an automated analytics pipeline for supply chain and inventory data, followed by AI-generated reports and intelligent business alerts.",
+   "image": "/project-4.png",
+   "category": "Upcoming Project",
+   "technologies": [
+    "Python",
+    "SQL",
+    "Power BI"
+   ],
+   "link": "",
+   "problem": "Supply chain teams often react late to stock-outs and excess inventory because information is scattered and reports are manual.",
+   "solution": "Planned in two stages. Stage 1: a fully working automated pipeline using Python, SQL and Power BI. Stage 2: AI-generated reports and intelligent business alerts.",
+   "result": "Coming soon."
+  },
+  {
+   "title": "FEM-Health (Upcoming)",
+   "description": "An upcoming health analytics project built in Microsoft Fabric that will turn health-related data into clear, easy-to-read dashboards and insights.",
+   "image": "/project-5.png",
+   "category": "Upcoming Project",
+   "technologies": [
+    "Microsoft Fabric"
+   ],
+   "link": "",
+   "problem": "Planned: health data is often scattered and hard to interpret.",
+   "solution": "Planned: an analytics solution built end to end in Microsoft Fabric that organizes the data and highlights key patterns.",
+   "result": "Coming soon."
+  }
+ ],
+ "experiences": [
+  {
+   "company": "Kota Super Thermal Power Station (KSTPS)",
+   "logo": "",
+   "position": "Data Analyst Intern",
+   "department": "Data Analytics",
+   "period": "Jun 2026 - Jul 2026",
+   "type": "Internship",
+   "location": "Kota, Rajasthan",
+   "mode": "On-site",
+   "description": "Worked with the plant's generation and outage data to make unit-level reporting reliable and easier to understand.\n\n- Reconciled and standardized irregular unit-level generation and outage records using SQL and Advanced Excel, creating a consistent, analysis-ready dataset for plant reporting.\n- Wrote Python (Pandas, NumPy) scripts to evaluate generation efficiency, surfacing unit-level performance patterns, variance trends and Plant Load Factor (PLF) fluctuations.",
+   "skills": [
+    "SQL",
+    "Advanced Excel",
+    "Python",
+    "Pandas",
+    "NumPy"
+   ],
+   "certificate": "/kstps-letter.jpg"
+  },
+  {
+   "company": "Scramblelabs Technology Pvt. Ltd.",
+   "logo": "",
+   "position": "Data Analyst Intern",
+   "department": "Technical Department",
+   "period": "Nov 2025 - Dec 2025",
+   "type": "Summer Internship",
+   "location": "Gurugram, Haryana",
+   "mode": "Hybrid",
+   "description": "Completed a Summer Internship as a Data Analyst Intern (1 Nov 2025 to 31 Dec 2025), contributing to data analysis, data management and business reporting to support data-driven decision-making.\n\n- Collected, cleaned and organized structured datasets using Microsoft Excel and SQL, and built Python and SQL data-preparation workflows to transform and validate data.\n- Performed data analysis and EDA to identify trends, patterns and key performance indicators.\n- Developed interactive dashboards and visual reports using Microsoft Power BI, and Matplotlib visualizations.\n- Collaborated with team members to validate data accuracy, prepare analytical reports and communicate actionable insights; submitted an end-to-end project report.",
+   "skills": [
+    "Python",
+    "SQL",
+    "Excel",
+    "Power BI",
+    "EDA",
+    "Matplotlib"
+   ],
+   "certificate": "/scramblelabs-letter.jpg"
+  }
+ ],
+ "certifications": [],
+ "achievements": [
+  {
+   "title": "President, Eureka Club, VIT Bhopal",
+   "year": "",
+   "description": "Led the club as President after serving as Joint Secretary and Vice President. Guided 60+ members, delivered 12+ events and managed team workflows, building strong skills in leadership, planning and communication."
+  },
+  {
+   "title": "Operational Manager, Central India Club, VIT Bhopal",
+   "year": "",
+   "description": "Managed the club's daily operations, allocated tasks across the team and tracked progress so events and activities ran smoothly."
+  },
+  {
+   "title": "HackerRank, 5 Gold Stars in SQL",
+   "year": "",
+   "description": "Earned 5 gold stars in SQL on HackerRank by solving problems on joins, aggregation, window functions and query optimization."
+  }
+ ],
+ "publications": [],
+ "skills": [
+  {
+   "name": "C",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "C++",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "Python",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "MySQL",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "Pandas",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "NumPy",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "Scikit-learn",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "Git",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "GitHub",
+   "category": "Languages, Libraries & Databases"
+  },
+  {
+   "name": "Power BI",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "DAX",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "Power Query",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "Report Builder",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "Advanced Excel",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "Matplotlib",
+   "category": "BI & Visualization"
+  },
+  {
+   "name": "Microsoft Fabric",
+   "category": "Cloud & Data Platforms"
+  },
+  {
+   "name": "Microsoft Azure",
+   "category": "Cloud & Data Platforms"
+  },
+  {
+   "name": "HTML5",
+   "category": "Web Development"
+  },
+  {
+   "name": "CSS3",
+   "category": "Web Development"
+  },
+  {
+   "name": "JavaScript",
+   "category": "Web Development"
+  },
+  {
+   "name": "Bootstrap",
+   "category": "Web Development"
+  },
+  {
+   "name": "Canva",
+   "category": "Design & Productivity"
+  },
+  {
+   "name": "Figma",
+   "category": "Design & Productivity"
+  },
+  {
+   "name": "Notion",
+   "category": "Design & Productivity"
+  },
+  {
+   "name": "Framer",
+   "category": "Design & Productivity"
+  }
+ ],
+ "what_id_do": [
+  {
+   "title": "Interactive Power BI Dashboards",
+   "description": "Designing multi-page dashboards with optimized DAX and Power Query for clear KPI tracking."
+  },
+  {
+   "title": "Data Cleaning & Preparation",
+   "description": "Reconciling messy records with SQL, Excel and Python into reliable, analysis-ready datasets."
+  },
+  {
+   "title": "SQL Analysis & Modeling",
+   "description": "Writing SQL views and window-function queries for aging, funnel and performance analysis."
+  },
+  {
+   "title": "Exploratory Data Analysis",
+   "description": "Using Pandas, NumPy and Matplotlib to uncover trends, variance and patterns."
+  },
+  {
+   "title": "Business Reporting & Storytelling",
+   "description": "Turning findings into reports and recommendations decision-makers can act on."
+  },
+  {
+   "title": "Design for Data",
+   "description": "Using Figma, Canva and Framer to keep reports and visuals clean and consistent."
+  }
+ ],
+ "hobbies": [],
+ "contributions": [],
+ "social_links": [
+  {
+   "name": "GitHub",
+   "url": "https://github.com/Shelly21-byte"
+  },
+  {
+   "name": "LinkedIn",
+   "url": "https://www.linkedin.com/in/sharma-shelly-s"
+  },
+  {
+   "name": "HackerRank",
+   "url": "https://www.hackerrank.com/profile/shelly200421"
+  },
+  {
+   "name": "LeetCode",
+   "url": "https://leetcode.com/u/shellys2004_/"
+  },
+  {
+   "name": "Instagram",
+   "url": "https://instagram.com/shellyssharma_"
+  },
+  {
+   "name": "Email",
+   "url": "mailto:shellysharma.connect@gmail.com"
+  }
+ ],
+ "contact_info": {
+  "email": "shellysharma.connect@gmail.com",
+  "location": "Bhopal, India",
+  "topmate_link": ""
+ }
+}
