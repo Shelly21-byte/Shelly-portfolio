@@ -1,6 +1,7 @@
 import Section from './ui/Section'
 
 const CERTIFICATES = [
+  { title: 'Microsoft Certified: Power BI Data Analyst Associate (PL-300)', issuer: 'Microsoft', date: 'Dec 6, 2026', image: '/cert-pl300.webp' },
   { title: 'Google Data Analytics Professional Certificate', issuer: 'Google, via Coursera', date: 'Aug 2026', image: '/cert-google-data-analytics.jpg' },
   { title: 'SQL (Intermediate)', issuer: 'HackerRank', date: 'Nov 2026', image: '/cert-hackerrank-sql-intermediate.jpg' },
   { title: 'Google IT Support Professional Certificate', issuer: 'Google, via Coursera', date: 'Mar 2026', image: '/cert-google-it-support.jpg' },
