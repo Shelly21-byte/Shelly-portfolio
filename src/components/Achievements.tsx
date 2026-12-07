@@ -30,6 +30,7 @@ export default function Achievements() {
       </ol>
       <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4">
         {[
+          ['/notion-community.webp', 'Notion Community event photograph'],
           ['/eureka-id.jpg', 'Eureka Club board member ID, President'],
           ['/central-id.jpg', 'Central India Club ID, Operational Manager'],
           ['/central-group.jpg', 'Central India Club event group photo'],
