@@ -111,7 +111,7 @@ function ProjectRow({
               </dl>
 
               <div className="mt-8">
-                <p className="eyebrow">Built with</p>
+                <p className="eyebrow">{project.tagsLabel ?? 'Built with'}</p>
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {project.technologies.map((technology) => (
                     <li key={technology} className="pill">
