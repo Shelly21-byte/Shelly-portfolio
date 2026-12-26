@@ -85,6 +85,22 @@
       "result": "Tracked INR 397M in simulated revenue at 7.93% session conversion and pinpointed a 65.2% checkout-abandonment bottleneck."
     },
     {
+      "title": "The Small Cart Dilemma: Small-Order Checkout UX Concept",
+      "description": "An independent UX concept exploring how checkout fees affect small orders on Blinkit. Based on a checkout example and public desk research, it proposes clearer fee explanations and side-by-side threshold comparisons so customers can understand the total cost before deciding whether to add items, continue, or leave. This is a concept, not an official Blinkit project, and has not yet been user-tested.",
+      "image": "/project-small-cart.svg",
+      "category": "Product & UX Case Study",
+      "technologies": [
+        "Checkout analysis",
+        "Desk research",
+        "Product thinking"
+      ],
+      "tagsLabel": "Focus areas",
+      "link": "https://gravel-amount-65b.notion.site/The-Small-Cart-Dilemma-442f0c56b94e80e0b742ea196c331bd2",
+      "problem": "In the checkout example, a ₹13 item became a ₹96 order after ₹83 in fees. On low-cost orders, charges can make it difficult to judge whether paying the fees or adding more items is better. This is a hypothesis from one checkout example, not validated user research.",
+      "solution": "Proposed a clearer checkout that shows the current total early, presents the small-cart and free-delivery thresholds together, compares estimated final totals, explains each fee, and keeps the choice with the customer: continue, edit the cart, or leave.",
+      "result": "Key insight: avoiding a fee can still mean spending more overall. In the example, reaching the ₹99 threshold would produce an estimated ₹158 total, while reaching ₹199 would produce an estimated ₹222 total. These are illustrative estimates based on assumptions about which fees change, not tested outcomes."
+    },
+    {
       "title": "AI-Powered Supply Chain & Inventory Intelligence (Upcoming)",
       "description": "An upcoming project that will use Python, SQL and Power BI to build an automated analytics pipeline for supply chain and inventory data, followed by AI-generated reports and intelligent business alerts.",
       "image": "/project-4.png",
