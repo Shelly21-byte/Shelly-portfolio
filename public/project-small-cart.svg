@@ -3,7 +3,7 @@
   <desc id="desc">Case study cover with the subtitle Making checkout costs clearer and a shopping cart illustration.</desc>
   <rect width="1500" height="600" fill="#fff4cc"/>
   <g fill="#173f31" font-family="Georgia, 'Times New Roman', serif">
-    <text x="110" y="273" font-size=" seventy" font-size="72" font-weight="700" letter-spacing="1">The Small Cart Dilemma</text>
+    <text x="110" y="273" font-size="72" font-weight="700" letter-spacing="1">The Small Cart Dilemma</text>
     <text x="112" y="352" font-size="38" letter-spacing="1">Making checkout costs clearer</text>
   </g>
   <g fill="none" stroke="#218052" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
