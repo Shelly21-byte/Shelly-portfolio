@@ -110,7 +110,7 @@ function ProjectRow({
                 </div>
               </dl>
 
-              <div className="mt-8">
+              {project.technologies.length > 0 ? <div className="mt-8">
                 <p className="eyebrow">{project.tagsLabel ?? 'Built with'}</p>
                 <ul className="mt-4 flex flex-wrap gap-2">
                   {project.technologies.map((technology) => (
@@ -119,7 +119,7 @@ function ProjectRow({
                     </li>
                   ))}
                 </ul>
-              </div>
+              </div> : null}
 
               {project.link ? (<a
                 href={project.link}
@@ -150,8 +150,8 @@ export default function Projects() {
     <Section
       id="work"
       label="Work"
-      title="Dashboards I have built."
-      lede="Analytics projects — each one started with a business question I wanted to answer."
+      title="Projects & Case Studies."
+      lede="Analytics projects and case studies — each one started with a question worth exploring."
       action={<span className="eyebrow">{projects.length} projects</span>}
     >
       <div className="border-t border-hairline">
