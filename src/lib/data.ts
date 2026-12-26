@@ -39,6 +39,7 @@ export interface Project {
   solution: string
   result: string
   collaboration?: string
+  tagsLabel?: string
 }
 
 export interface ExperienceItem {
