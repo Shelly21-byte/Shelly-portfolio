@@ -13,7 +13,7 @@ function ProjectImage({ project }: { project: Project }) {
   const [failed, setFailed] = useState(false)
 
   return (
-    <div className="aspect-[4/3] w-full overflow-hidden border border-hairline bg-surface">
+    <div className={`w-full overflow-hidden border border-hairline bg-surface ${project.title === 'The Small Cart Dilemma' ? 'aspect-[5/2]' : 'aspect-[4/3]'}`}>
       <img
         src={failed ? '/placeholder.svg' : project.image}
         alt={project.title}
