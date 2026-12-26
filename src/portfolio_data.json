@@ -85,16 +85,11 @@
       "result": "Tracked INR 397M in simulated revenue at 7.93% session conversion and pinpointed a 65.2% checkout-abandonment bottleneck."
     },
     {
-      "title": "The Small Cart Dilemma: Small-Order Checkout UX Concept",
-      "description": "An independent UX concept exploring how checkout fees affect small orders on Blinkit. Based on a checkout example and public desk research, it proposes clearer fee explanations and side-by-side threshold comparisons so customers can understand the total cost before deciding whether to add items, continue, or leave. This is a concept, not an official Blinkit project, and has not yet been user-tested.",
+      "title": "The Small Cart Dilemma",
+      "description": "A product case study examining how extra checkout fees can change the perceived value of small orders. It explores the small-cart dilemma and proposes clearer fee communication to help shoppers make more informed checkout decisions.",
       "image": "/project-small-cart.svg",
-      "category": "Product & UX Case Study",
-      "technologies": [
-        "Checkout analysis",
-        "Desk research",
-        "Product thinking"
-      ],
-      "tagsLabel": "Focus areas",
+      "category": "Case Study",
+      "technologies": [],
       "link": "https://gravel-amount-65b.notion.site/The-Small-Cart-Dilemma-442f0c56b94e80e0b742ea196c331bd2",
       "problem": "In the checkout example, a ₹13 item became a ₹96 order after ₹83 in fees. On low-cost orders, charges can make it difficult to judge whether paying the fees or adding more items is better. This is a hypothesis from one checkout example, not validated user research.",
       "solution": "Proposed a clearer checkout that shows the current total early, presents the small-cart and free-delivery thresholds together, compares estimated final totals, explains each fee, and keeps the choice with the customer: continue, edit the cart, or leave.",
