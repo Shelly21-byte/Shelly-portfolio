@@ -87,7 +87,7 @@
     {
       "title": "Financial Fraud Analyst Agent — SENTINELX WinterShield",
       "description": "Implemented a financial fraud detection agent as part of the SENTINELX WinterShield team project. It flags suspicious donation and payout patterns, estimates financial exposure, and generates explainable findings with transaction IDs and risk scores.",
-      "image": "/placeholder.svg",
+      "image": "/sentinelx-wintershield.png",
       "category": "AI & Fraud Detection",
       "technologies": [
         "Python",
