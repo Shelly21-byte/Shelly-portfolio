@@ -143,8 +143,30 @@ function ProjectRow({
   )
 }
 
+type WorkFilter = 'all' | 'projects' | 'case-studies'
+
 export default function Projects() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
+  const [activeFilter, setActiveFilter] = useState<WorkFilter>('all')
+
+  const caseStudies = projects.filter((project) =>
+    project.category.toLowerCase().includes('case study'),
+  )
+  const regularProjects = projects.filter(
+    (project) => !project.category.toLowerCase().includes('case study'),
+  )
+  const visibleProjects =
+    activeFilter === 'projects'
+      ? regularProjects
+      : activeFilter === 'case-studies'
+        ? caseStudies
+        : projects
+
+  const filters: { id: WorkFilter; label: string; count: number }[] = [
+    { id: 'all', label: 'All', count: projects.length },
+    { id: 'projects', label: 'Projects', count: regularProjects.length },
+    { id: 'case-studies', label: 'Case Studies', count: caseStudies.length },
+  ]
 
   return (
     <Section
@@ -152,10 +174,36 @@ export default function Projects() {
       label="Work"
       title="Projects & Case Studies."
       lede="Analytics projects and case studies — each one started with a question worth exploring."
-      action={<span className="eyebrow">{projects.length} projects</span>}
+      action={<span className="eyebrow">{visibleProjects.length} shown</span>}
     >
+      <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Filter work">
+        {filters.map((filter) => (
+          <button
+            key={filter.id}
+            type="button"
+            onClick={() => {
+              setActiveFilter(filter.id)
+              setOpenIndex(0)
+            }}
+            aria-pressed={activeFilter === filter.id}
+            className={`inline-flex items-center gap-2 rounded-full border px-4 py-2 text-[13px] transition-colors duration-200 ${
+              activeFilter === filter.id
+                ? 'border-ink bg-ink text-white'
+                : 'border-hairline bg-transparent text-ink-soft hover:border-ink hover:text-ink'
+            }`}
+          >
+            {filter.label}
+            <span className={`font-mono text-[10px] ${
+              activeFilter === filter.id ? 'text-white/70' : 'text-ink-mute'
+            }`}>
+              {String(filter.count).padStart(2, '0')}
+            </span>
+          </button>
+        ))}
+      </div>
+
       <div className="border-t border-hairline">
-        {projects.map((project, index) => (
+        {visibleProjects.map((project, index) => (
           <ProjectRow
             key={project.title}
             project={project}
