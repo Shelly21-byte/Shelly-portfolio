@@ -282,6 +282,10 @@
       "category": "BI & Visualization"
     },
     {
+      "name": "Google Sheets",
+      "category": "BI & Visualization"
+    },
+    {
       "name": "Matplotlib",
       "category": "BI & Visualization"
     },
@@ -291,6 +295,10 @@
     },
     {
       "name": "Microsoft Azure",
+      "category": "Cloud & Data Platforms"
+    },
+    {
+      "name": "Vercel",
       "category": "Cloud & Data Platforms"
     },
     {
