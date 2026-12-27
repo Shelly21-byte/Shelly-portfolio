@@ -35,6 +35,7 @@ export interface Project {
   category: string
   technologies: string[]
   link: string
+  contribution_link?: string
   problem: string
   solution: string
   result: string
