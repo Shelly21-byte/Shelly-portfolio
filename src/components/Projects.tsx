@@ -83,7 +83,7 @@ function ProjectRow({
           <div
             id={panelId}
             aria-hidden={!isOpen}
-            className="grid gap-8 pb-10 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_16rem] lg:gap-12 lg:pl-14"
+            className="grid gap-8 pb-10 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_20rem] lg:gap-12 lg:pl-14"
           >
             <div className="min-w-0">
               {project.title !== shortTitle(project.title) ? (
@@ -139,8 +139,19 @@ function ProjectRow({
               </a>) : (<p className="mt-9 font-mono text-[11px] uppercase tracking-label text-ink-mute">Upcoming project</p>)}
             </div>
 
-            <div className="lg:order-last">
-              <ProjectImage project={project} />
+            <div className="flex items-start justify-center lg:order-last">
+              {project.title === 'How Myntra’s Pricing May Shape AOV and Conversion' ||
+              project.title === 'The Small Cart Dilemma' ? (
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  loading="lazy"
+                  className="block h-auto max-h-[22rem] w-auto max-w-full object-contain"
+                  style={{ objectFit: 'contain', objectPosition: 'center' }}
+                />
+              ) : (
+                <ProjectImage project={project} />
+              )}
             </div>
           </div>
         </div>
