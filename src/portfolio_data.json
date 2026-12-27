@@ -316,6 +316,26 @@
     {
       "name": "Framer",
       "category": "Design & Productivity"
+    },
+    {
+      "name": "n8n",
+      "category": "Automation & AI"
+    },
+    {
+      "name": "Google Apps Script",
+      "category": "Automation & AI"
+    },
+    {
+      "name": "Gemini API",
+      "category": "Automation & AI"
+    },
+    {
+      "name": "ChatGPT API",
+      "category": "Automation & AI"
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "Automation & AI"
     }
   ],
   "what_id_do": [
