@@ -127,16 +127,36 @@ function ProjectRow({
                 </ul>
               </div> : null}
 
-              {project.link ? (<a
-                href={project.link}
-                target="_blank"
-                rel="noopener noreferrer"
-                tabIndex={isOpen ? 0 : -1}
-                className="group mt-9 inline-flex items-center gap-2 border-b border-ink pb-1 text-[14px] font-medium text-ink"
-              >
-                {actionLabel}
-                <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-              </a>) : (<p className="mt-9 font-mono text-[11px] uppercase tracking-label text-ink-mute">Upcoming project</p>)}
+              {project.link || project.contribution_link ? (
+                <div className="mt-9 flex flex-wrap gap-x-6 gap-y-3">
+                  {project.link ? (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      tabIndex={isOpen ? 0 : -1}
+                      className="group inline-flex items-center gap-2 border-b border-ink pb-1 text-[14px] font-medium text-ink"
+                    >
+                      {actionLabel}
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </a>
+                  ) : null}
+                  {project.contribution_link ? (
+                    <a
+                      href={project.contribution_link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      tabIndex={isOpen ? 0 : -1}
+                      className="group inline-flex items-center gap-2 border-b border-ink pb-1 text-[14px] font-medium text-ink"
+                    >
+                      My merged PR
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </a>
+                  ) : null}
+                </div>
+              ) : (
+                <p className="mt-9 font-mono text-[11px] uppercase tracking-label text-ink-mute">Upcoming project</p>
+              )}
             </div>
 
             <div className="flex items-start justify-center lg:order-last">
