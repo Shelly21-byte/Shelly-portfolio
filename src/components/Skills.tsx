@@ -10,6 +10,8 @@ const COLORS: Record<string, [string, string]> = {
   'Microsoft Azure': ['#0078d4', '#fff'], HTML5: ['#e34f26', '#fff'], CSS3: ['#1572b6', '#fff'],
   JavaScript: ['#f7df1e', '#000'], Bootstrap: ['#7952b3', '#fff'], Canva: ['#00c4cc', '#fff'],
   Figma: ['#f24e1e', '#fff'], Notion: ['#000000', '#fff'], Framer: ['#0055ff', '#fff'],
+  n8n: ['#ea4b71', '#fff'], 'Google Apps Script': ['#4285f4', '#fff'], 'Gemini API': ['#8e75b2', '#fff'],
+  'ChatGPT API': ['#412991', '#fff'], 'Prompt Engineering': ['#5a4fcf', '#fff'],
 }
 
 export default function Skills() {
