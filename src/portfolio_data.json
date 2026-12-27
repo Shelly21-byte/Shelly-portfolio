@@ -96,6 +96,23 @@
       "result": "Key insight: avoiding a fee can still mean spending more overall. In the example, reaching the ₹99 threshold would produce an estimated ₹158 total, while reaching ₹199 would produce an estimated ₹222 total. These are illustrative estimates based on assumptions about which fees change, not tested outcomes."
     },
     {
+      "title": "How Myntra’s Pricing May Shape AOV and Conversion",
+      "description": "An independent checkout teardown exploring how discounts, MynCash and add-on recommendations may shape purchase decisions. I examined one checkout where a ₹239 product became ₹262 after a ₹23 platform fee, alongside a ₹22 MynCash balance and an add-more prompt. The case study maps possible effects on AOV, conversion and customer trust, then proposes experiments to test them.",
+      "image": "/project-myntra-cover.webp",
+      "category": "Product & Growth Case Study",
+      "technologies": [
+        "Pricing Strategy",
+        "GTM",
+        "Funnel Analysis",
+        "Competitor Research",
+        "Experiment Design"
+      ],
+      "link": "https://app.notion.com/p/How-Myntra-s-Pricing-May-Shape-AOV-and-Conversion-443f0c56b94e80b09750fce7fe33f04f?source=copy_link",
+      "problem": "A discounted product price may not tell the whole checkout story. In the checkout I reviewed, the product was ₹239, the platform fee was ₹23 and the final payable total was ₹262. A ₹22 MynCash balance also came with a prompt to add items worth ₹37 more to apply it. This is an observation from one checkout, not proof of Myntra’s intent or customer impact.",
+      "solution": "Mapped how price anchoring, platform fees, reward thresholds and add-on recommendations could influence the purchase journey. Added a directional competitor benchmark, identified trust and cart-abandonment trade-offs, and designed A/B tests for earlier total-price disclosure, clearer MynCash eligibility and more relevant add-on recommendations.",
+      "result": "Outlined a measurement plan covering conversion rate, AOV, checkout abandonment, add-on attachment, repeat purchase and CAC payback. The case study treats business impact as hypotheses to validate, not measured results."
+    },
+    {
       "title": "AI-Powered Supply Chain & Inventory Intelligence (Upcoming)",
       "description": "An upcoming project that will use Python, SQL and Power BI to build an automated analytics pipeline for supply chain and inventory data, followed by AI-generated reports and intelligent business alerts.",
       "image": "/project-4.png",
