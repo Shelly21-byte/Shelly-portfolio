@@ -11,15 +11,21 @@ import Section from './ui/Section'
 
 function ProjectImage({ project }: { project: Project }) {
   const [failed, setFailed] = useState(false)
+  const isWideCaseStudyCover = [
+    'The Small Cart Dilemma',
+    'How Myntra’s Pricing May Shape AOV and Conversion',
+  ].includes(project.title)
 
   return (
-    <div className={`w-full overflow-hidden border border-hairline bg-surface ${['The Small Cart Dilemma', 'How Myntra’s Pricing May Shape AOV and Conversion'].includes(project.title) ? 'aspect-[5/2]' : 'aspect-[4/3]'}`}>
+    <div
+      className={`w-full overflow-hidden border border-hairline ${isWideCaseStudyCover ? 'aspect-[16/9] bg-[#fce4e8]' : 'aspect-[4/3] bg-surface'}`}
+    >
       <img
         src={failed ? '/placeholder.svg' : project.image}
         alt={project.title}
         loading="lazy"
         onError={() => setFailed(true)}
-        className="h-full w-full object-cover"
+        className={`h-full w-full ${isWideCaseStudyCover ? 'object-contain' : 'object-cover'}`}
       />
     </div>
   )
