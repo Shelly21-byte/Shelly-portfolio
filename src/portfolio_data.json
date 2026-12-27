@@ -85,6 +85,22 @@
       "result": "Tracked INR 397M in simulated revenue at 7.93% session conversion and pinpointed a 65.2% checkout-abandonment bottleneck."
     },
     {
+      "title": "Financial Fraud Analyst Agent — SENTINELX WinterShield",
+      "description": "Implemented a financial fraud detection agent as part of the SENTINELX WinterShield team project. It flags suspicious donation and payout patterns, estimates financial exposure, and generates explainable findings with transaction IDs and risk scores.",
+      "image": "/placeholder.svg",
+      "category": "AI & Fraud Detection",
+      "technologies": [
+        "Python",
+        "GitHub Actions"
+      ],
+      "link": "https://github.com/riya040204/sentinelx-wintershield",
+      "contribution_link": "https://github.com/riya040204/sentinelx-wintershield/pull/3",
+      "problem": "Donation and payout activity can contain repeated, unusual, or mismatched patterns that need analyst review.",
+      "solution": "Built deterministic checks for repeated donations, unusual amounts, multiple donors to one recipient, cumulative payouts above donations, repeated payout destinations, and suspicious donation-to-payout sequences.",
+      "result": "Added automated tests in GitHub Actions. The agent provides explainable risk indicators for analyst review rather than automatically blocking transactions.",
+      "collaboration": "Team project · My contribution"
+    },
+    {
       "title": "The Small Cart Dilemma",
       "description": "A product case study examining how extra checkout fees can change the perceived value of small orders. It explores the small-cart dilemma and proposes clearer fee communication to help shoppers make more informed checkout decisions.",
       "image": "/project-small-cart.svg",
