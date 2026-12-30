@@ -59,7 +59,7 @@ export default function Hero() {
               {isResumeMenuOpen && (
                 <div className="absolute left-0 top-full z-20 mt-2 w-full min-w-[13rem] overflow-hidden rounded-xl border border-hairline bg-white p-1.5 shadow-lg sm:w-56">
                   <a
-                    href="https://raw.githubusercontent.com/Shelly21-byte/Resume/main/Shelly_Sharma_Resume_TechRole.pdf"
+                    href="https://github.com/Shelly21-byte/Resume/blob/main/Shelly_Sharma_Resume_TechRole.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsResumeMenuOpen(false)}
@@ -69,7 +69,7 @@ export default function Hero() {
                     <span className="mt-0.5 block text-xs font-normal text-ink-mute">Open PDF in a new tab</span>
                   </a>
                   <a
-                    href="https://raw.githubusercontent.com/Shelly21-byte/Resume/main/Shelly_Sharma_Resume_NonTech.pdf"
+                    href="https://github.com/Shelly21-byte/Resume/blob/main/Shelly_Sharma_Resume_NonTech.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={() => setIsResumeMenuOpen(false)}
