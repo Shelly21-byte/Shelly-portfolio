@@ -10,6 +10,7 @@ for (let index = 0; index < personal.roles.length; index += 2) {
 export default function Hero() {
   const { name, photos } = personal
   const [isModalOpen, setIsModalOpen] = useState(false)
+  const [isResumeMenuOpen, setIsResumeMenuOpen] = useState(false)
 
   return (
     <section className="pb-14 pt-16 sm:pb-16 sm:pt-20 lg:pb-20 lg:pt-24">
@@ -42,6 +43,44 @@ export default function Hero() {
             >
               Connect With Me
             </button>
+
+            <div className="relative mx-auto w-full max-w-[16rem] sm:mx-0 sm:w-auto sm:max-w-none">
+              <button
+                type="button"
+                aria-haspopup="true"
+                aria-expanded={isResumeMenuOpen}
+                onClick={() => setIsResumeMenuOpen((open) => !open)}
+                className="inline-flex min-h-[2.75rem] w-full items-center justify-center gap-2 rounded-full border border-hairline px-7 py-3.5 text-sm font-medium text-ink transition-all duration-300 ease-editorial hover:border-ink sm:w-auto"
+              >
+                Resume
+                <span aria-hidden="true" className="text-xs">▾</span>
+              </button>
+
+              {isResumeMenuOpen && (
+                <div className="absolute left-0 top-full z-20 mt-2 w-full min-w-[13rem] overflow-hidden rounded-xl border border-hairline bg-white p-1.5 shadow-lg sm:w-56">
+                  <a
+                    href="https://raw.githubusercontent.com/Shelly21-byte/Resume/main/Shelly_Sharma_Resume_TechRole.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setIsResumeMenuOpen(false)}
+                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-surface"
+                  >
+                    Tech Role Resume
+                    <span className="mt-0.5 block text-xs font-normal text-ink-mute">Open PDF in a new tab</span>
+                  </a>
+                  <a
+                    href="https://raw.githubusercontent.com/Shelly21-byte/Resume/main/Shelly_Sharma_Resume_NonTech.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setIsResumeMenuOpen(false)}
+                    className="block rounded-lg px-3 py-2.5 text-sm font-medium text-ink transition-colors hover:bg-surface"
+                  >
+                    Non-Tech Role Resume
+                    <span className="mt-0.5 block text-xs font-normal text-ink-mute">Open PDF in a new tab</span>
+                  </a>
+                </div>
+              )}
+            </div>
           </div>
         </div>
 
